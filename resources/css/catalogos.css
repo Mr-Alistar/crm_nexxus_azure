@@ -1,0 +1,267 @@
+/* Estilos base para las píldoras (Las etiquetas de las categorías siguen siendo redondas) */
+.badge.rounded-pill {
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Paleta de 5 Colores Pastel */
+/* 0: Azul */
+.bg-header-0 {
+    background-color: #e8f0fe;
+}
+
+.text-theme-0 {
+    color: #1967d2 !important;
+}
+
+.border-theme-0 {
+    border: 1px solid #c6d8f9 !important;
+}
+
+.bg-pill-0 {
+    background-color: #e8f0fe;
+    color: #1967d2;
+}
+
+/* 1: Amarillo/Naranja */
+.bg-header-1 {
+    background-color: #fef7e0;
+}
+
+.text-theme-1 {
+    color: #b06000 !important;
+}
+
+.border-theme-1 {
+    border: 1px solid #fbeaba !important;
+}
+
+.bg-pill-1 {
+    background-color: #fef7e0;
+    color: #b06000;
+}
+
+/* 2: Verde */
+.bg-header-2 {
+    background-color: #e6f4ea;
+}
+
+.text-theme-2 {
+    color: #1e8e3e !important;
+}
+
+.border-theme-2 {
+    border: 1px solid #cce8d6 !important;
+}
+
+.bg-pill-2 {
+    background-color: #e6f4ea;
+    color: #1e8e3e;
+}
+
+/* 3: Rojo/Rosa */
+.bg-header-3 {
+    background-color: #fce8e6;
+}
+
+.text-theme-3 {
+    color: #d93025 !important;
+}
+
+.border-theme-3 {
+    border: 1px solid #fbd6d2 !important;
+}
+
+.bg-pill-3 {
+    background-color: #fce8e6;
+    color: #d93025;
+}
+
+/* 4: Morado */
+.bg-header-4 {
+    background-color: #f3e8fd;
+}
+
+.text-theme-4 {
+    color: #9334e6 !important;
+}
+
+.border-theme-4 {
+    border: 1px solid #e5d1f9 !important;
+}
+
+.bg-pill-4 {
+    background-color: #f3e8fd;
+    color: #9334e6;
+}
+
+/* Animación del chevron */
+.chevron-icon {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.chevron-icon.expanded {
+    transform: rotate(-180deg);
+}
+
+/* Animación de aparición suave */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-appear {
+    animation: fadeInDown 0.3s ease-out forwards;
+}
+
+/* Estilo para el input de agregar opción en la tarjeta */
+.add-option-wrapper {
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.add-option-wrapper input {
+    border: none;
+    box-shadow: none !important;
+}
+
+.add-option-wrapper button {
+    border: none;
+    border-left: 1px solid #e0e0e0;
+    background-color: #fff;
+    font-weight: 500;
+    color: #333;
+}
+
+.add-option-wrapper button:hover {
+    background-color: #f8f9fa;
+}
+
+/* Dropdown personalizado para los 3 puntos */
+.custom-dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    min-width: 160px;
+    z-index: 9999;
+}
+
+.custom-dropdown-menu.show {
+    display: block;
+    animation: fadeInDown 0.2s ease-out;
+}
+
+/* Estilos específicos para el Modal de Crear */
+.pill-crear {
+    background-color: #e6f4ea;
+    color: #1e8e3e;
+    border: 1px solid #cce8d6;
+    font-weight: normal;
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+/* Estilos específicos para el Modal de Editar (Mismo diseño pero con tono Primary para combinar) */
+.pill-editar {
+    background-color: #e8f0fe;
+    color: #0d6efd;
+    border: 1px solid #c6d8f9;
+    font-weight: normal;
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+/* Contenedor con scroll para las píldoras en los modales */
+.scrollable-pills {
+    max-height: 220px;
+    /* Ajusta este valor si quieres la caja más alta o más bajita */
+    overflow-y: auto;
+    align-content: flex-start;
+}
+
+/* Diseño personalizado del scrollbar (Chrome, Edge, Safari) */
+.scrollable-pills::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollable-pills::-webkit-scrollbar-track {
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin: 4px 0;
+    /* Un pequeño margen para que no toque los bordes */
+}
+
+.scrollable-pills::-webkit-scrollbar-thumb {
+    background: #dee2e6;
+    border-radius: 10px;
+}
+
+.scrollable-pills::-webkit-scrollbar-thumb:hover {
+    background: #adb5bd;
+}
+
+.btn-close-pill {
+    cursor: pointer;
+    opacity: 0.6;
+    font-size: 1rem;
+    margin-left: 6px;
+    transition: 0.2s;
+}
+
+.btn-close-pill:hover {
+    opacity: 1;
+    color: #d93025;
+}
+
+.btn-success-custom {
+    background-color: #198754;
+    color: white;
+    border: none;
+}
+
+.btn-success-custom:hover {
+    background-color: #157347;
+    color: white;
+}
+
+
+/* Estilos para edición de píldoras en el modal de edición */
+.pill-editar .pill-text {
+    cursor: pointer;
+    transition: background-color 0.2s;
+    user-select: none;
+}
+
+.pill-editar .pill-text:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 4px;
+    padding: 0 2px;
+}
+
+.edit-pill-input {
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.875rem;
+    line-height: 1.2;
+    margin-right: 2px;
+    outline: none;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.15);
+}

@@ -1,0 +1,183 @@
+/* KPI cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.stat-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.stat-icon.blue { background: rgba(13, 110, 253, .1); color: #0d6efd; }
+.stat-icon.green { background: rgba(16, 185, 129, .12); color: #10b981; }
+.stat-icon.amber { background: rgba(245, 158, 11, .12); color: #f59e0b; }
+.stat-icon.purple { background: rgba(124, 58, 237, .12); color: #7c3aed; }
+.stat-icon.red { background: rgba(220, 53, 69, .1); color: #dc3545; }
+.stat-icon.gray { background: rgba(107, 114, 128, .12); color: #6b7280; }
+
+.stat-info { display: flex; flex-direction: column; min-width: 0; }
+.stat-label { font-size: .76rem; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: .03em; }
+.stat-value { font-size: 1.6rem; font-weight: 700; color: #1e293b; line-height: 1.25; }
+.stat-sub { font-size: .78rem; color: #94a3b8; margin-top: 2px; }
+
+/* Chart / content cards */
+.chart-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+    height: 100%;
+}
+
+.chart-card h5 {
+    font-weight: 700;
+    margin-bottom: .25rem;
+    color: #1e293b;
+}
+
+.chart-card .chart-subtitle {
+    font-size: .82rem;
+    color: #64748b;
+    margin-bottom: 1.25rem;
+    display: block;
+}
+
+.chart-body { position: relative; height: 260px; }
+
+.dash-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+}
+
+.dash-card-header {
+    padding: 1.1rem 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dash-card-header h5 { font-weight: 700; margin: 0; color: #1e293b; }
+
+/* Variante que se ajusta al contenido en vez de ocupar todo el ancho (ej. chips de especialidades) */
+.dash-card-fit {
+    display: inline-block;
+    max-width: 100%;
+}
+
+/* Ranking de asesores */
+.ranking-row {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    padding: .9rem 1.5rem;
+    border-bottom: 1px solid #f8fafc;
+}
+
+.ranking-row:last-child { border-bottom: none; }
+
+.ranking-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: .85rem;
+    flex-shrink: 0;
+}
+
+.progress-mini {
+    height: 6px;
+    border-radius: 99px;
+    background: #f1f5f9;
+    overflow: hidden;
+    width: 100%;
+}
+
+.progress-mini-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: #10b981;
+}
+
+/* Listas (urgentes, recientes, solicitudes) */
+.list-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    padding: .9rem 1.5rem;
+    border-bottom: 1px solid #f8fafc;
+}
+
+.list-row:last-child { border-bottom: none; }
+
+/* Actividad reciente (bitácora) */
+.timeline-item {
+    display: flex;
+    gap: .85rem;
+    padding: .95rem 1.5rem;
+    border-bottom: 1px solid #f8fafc;
+}
+
+.timeline-item:last-child { border-bottom: none; }
+
+.timeline-dot {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: .9rem;
+}
+
+/* Estado vacío */
+.empty-state {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    color: #94a3b8;
+}
+
+.empty-state i { font-size: 2rem; display: block; margin-bottom: .5rem; }
+
+/* Chips de especialidades (dashboard asesor) */
+.chip-especialidad {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    background: rgba(16, 185, 129, .1);
+    color: #0d9488;
+    border-radius: 99px;
+    padding: .4rem .9rem;
+    font-size: .8rem;
+    font-weight: 600;
+    margin: 0 .4rem .4rem 0;
+}
